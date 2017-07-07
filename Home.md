@@ -18,6 +18,6 @@ boost
 
 libxml2
 
-kgmod3 
+libkgmod3 
 
 
