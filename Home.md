@@ -5,7 +5,7 @@ aclocal
 
 autoreconf -i
 
-automake --add-mising
+automake --add-missing
 
 ./configure
 
